@@ -7,6 +7,10 @@
 [![license](https://img.shields.io/npm/l/mcp-lean.svg)](./LICENSE)
 [![node](https://img.shields.io/node/v/mcp-lean.svg)](https://nodejs.org)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andresleecom/mcp-lean/main/assets/audit-demo.gif" alt="mcp-lean audit — the same tools, a fraction of the startup tokens" width="720">
+</p>
+
 ---
 
 ## The problem
