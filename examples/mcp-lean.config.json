@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "echo": {
+      "command": "node",
+      "args": ["examples/echo-server.mjs"],
+      "description": "Tiny demo server with echo + add tools."
+    },
+    "toolbox": {
+      "command": "node",
+      "args": ["examples/toolbox-server.mjs"],
+      "description": "Realistic ~20-tool server (files, git, http, sql) for the audit demo."
+    }
+  },
+  "profiles": {
+    "all": ["*"],
+    "data": ["toolbox"]
+  },
+  "autoLoad": []
+}

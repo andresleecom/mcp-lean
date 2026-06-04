@@ -1,0 +1,61 @@
+{
+  "name": "mcp-lean",
+  "version": "0.1.0",
+  "description": "A lazy-loading MCP proxy that cuts your agent's startup context from tens of thousands of tokens to a few hundred — it exposes upstream tool schemas only when they're actually needed.",
+  "type": "module",
+  "bin": {
+    "mcp-lean": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "cursor",
+    "ai",
+    "agents",
+    "llm",
+    "proxy",
+    "context-window",
+    "tokens",
+    "lazy-loading"
+  ],
+  "author": "Andres Lee <hola@andreslee.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/andresleecom/mcp-lean#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andresleecom/mcp-lean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/andresleecom/mcp-lean/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
